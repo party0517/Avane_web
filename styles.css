@@ -1,0 +1,15 @@
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(40, 34, 34);
+    text-align:center;
+}
+#miTabla {
+            display: none;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        #miTabla td, #miTabla th {
+            border: 1px solid black;
+            padding: 8px;
+        }
